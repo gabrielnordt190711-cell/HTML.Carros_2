@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif; /* Fonte principal */
+    font-size: 12px; /* Tamanho do texto */
+    background-color: #f0f0f0; /* Cor de fundo */
+    color: #000000; /* Cor do texto */
+}
+
+
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+
+
+h1 {
+    color: #0004fd; /* Cor do h1 */
+    font-size: 24px;
+    font-family: Georgia, serif;
+    animation: color-change 3s infinite;
+}
+
+
